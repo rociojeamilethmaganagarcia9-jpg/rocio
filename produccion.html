@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Producción de la Miel - Detalle</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ----- Ajustes de encabezado ----- */
+    :root {
+      --amarillo: #d8b836;
+      --marron: #7a4b1d;
+      --fondo: #fff8e1;
+    }
+    
+    header {
+      background: var(--amarillo);
+      color: var(--marron);
+      padding: 1.5rem;
+      position: relative;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.3rem;
+      font-weight: bold;
+      text-transform: uppercase; /* MAYÚSCULAS */
+      letter-spacing: 1px;
+    }
+
+    nav {
+      position: absolute;
+      top: 1.2rem;
+      right: 1.5rem;
+    }
+
+    nav a {
+      background: var(--marron);
+      color: #fff;
+      padding: 0.5rem 1rem;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background: #5c3614;
+    }
+
+    /* Imagen de la abeja */
+    .abeja {
+      position: absolute;
+      top: 0.8rem;
+      right: 10rem;      /* separado del botón Inicio */
+      width: 70px;
+      height: auto;
+      z-index: 5;
+    }
+
+    /* Caja de pasos */
+    .pasos-miel {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .pasos-miel ol {
+      background: #fffdf0;
+      border: 2px solid #af9c4d;
+      border-radius: 12px;
+      padding: 1.5rem 2rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .pasos-miel li {
+      margin-bottom: 1.2rem;
+      line-height: 1.6;
+    }
+
+    .pasos-miel li strong {
+      color: #7a4b1d;
+      font-size: 1.1rem;
+    }
+    .img-pequena {
+  max-width: 400px;   /* ancho máximo, puedes cambiarlo */
+  width: 100%;        /* se ajusta de forma responsiva */
+  height: auto;       /* mantiene la proporción */
+  border-radius: 12px; /* opcional, bordes redondeados */
+  display: block;     /* para que quede centrada con margin */
+  margin: 1rem auto;
+}
+.img-pequena{
+     border: 2px solid #d3ba56;
+     border-radius: 12px;
+
+}
+.galeria {
+  display: flex;          /* las coloca en fila */
+  gap: 1rem;              /* espacio entre ellas */
+  justify-content: center;/* centra el conjunto */
+  flex-wrap: wrap;        /* si la pantalla es chica, saltan a la siguiente línea */
+}
+
+/* Si quieres mantener el tamaño reducido de img-pequena, no cambies nada más */
+.img-pequena {
+  max-width: 250px;  /* o el ancho que prefieras */
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>¿CÓMO ES SU PRODUCCIÓN?</h1>
+
+    <!-- Botón de inicio -->
+    <nav>
+      <a href="index1.html">Inicio</a>
+    </nav>
+
+    <!-- Abeja animada o PNG -->
+    <img src="abejita.gif" alt="Abeja animada" class="abeja">
+  </header>
+
+  <main class="pasos-miel">
+    <ol>
+      <li>
+        <strong>Recolección del néctar:</strong><br>
+        Abejas obreras visitan flores para recolectar néctar y polen.  
+        Guardan el néctar en su buche melario, una especie de “estómago” especial.
+      </li>
+
+      <li>
+        <strong>Transformación en el panal:</strong><br>
+        De regreso a la colmena, las abejas traspasan el néctar de una a otra, mezclándolo con enzimas.  
+        La enzima más importante es la invertasa, que convierte los azúcares complejos en azúcares simples (glucosa y fructosa).  
+        Con el abanico de sus alas, las abejas evaporan el exceso de agua hasta que el néctar se vuelve espeso.
+      </li>
+
+      <li>
+        <strong>Sellado de la miel:</strong><br>
+        Cuando la humedad es menor al 20 %, las abejas sellan la celda del panal con una tapa de cera.  
+        Esa miel ya está madura y puede conservarse por mucho tiempo.
+      </li>
+
+      <li>
+        <strong>Cosecha por el apicultor:</strong><br>
+        El apicultor retira los panales maduros, usando humo para calmar a las abejas.  
+        Se desopercula (se quita la tapa de cera) y se coloca el panal en una extractora centrífuga para extraer la miel.
+      </li>
+
+      <li>
+        <strong>Filtrado y envasado:</strong><br>
+        La miel se filtra para retirar restos de cera o impurezas.  
+        Finalmente se envasa en frascos limpios, sin necesidad de conservantes.
+      </li>
+    </ol>
+    
+    <div class="galeria">
+  <img src="pro.jpg"  alt="proceso de la miel" class="img-pequena">
+  <img src="pro2.jpg" alt="proceso de la miel" class="img-pequena">
+</div>
+
+    
+  </main>
+
+  <footer>
+    &copy; 2025 Tu Nombre. Todos los derechos reservados.
+  </footer>
+</body>
+</html>
+
+

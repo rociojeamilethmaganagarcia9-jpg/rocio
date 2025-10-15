@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRODUCCIÓN DE LA MIEL</title>
+  <style>
+    /* Colores base */
+    :root {
+      --amarillo: #d8b836;
+      --marron: #7a4b1d;
+      --fondo: #fff8e1;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--fondo);
+      color: #333;
+    }
+
+    header {
+      background: var(--amarillo);
+      color: var(--marron);
+      padding: 1.5rem;
+      text-align: center;
+      position: relative;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      font-weight: bold;
+      text-transform: uppercase; /* <-- NUEVA LÍNEA */
+    }
+
+    nav {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+    }
+
+    nav a {
+      background: var(--marron);
+      color: #fff;
+      padding: 0.5rem 1rem;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background: #5c3614;
+    }
+
+     .hero {
+  width: 30%;                /* ancho más pequeño, 80% del total */
+  max-width: 900px;          /* límite máximo */
+  height: 300px;             /* altura reducida */
+  margin: 2rem auto;         /* centrado horizontal y margen superior/inferior */
+  background: #ddd center/cover no-repeat;
+  background-image: url("ush.jpg"); /* <-- Aquí pones tu foto */
+  border-radius: 12px;       /* bordes redondeados opcionales */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2); /* sombrita opcional */
+}
+
+
+
+
+    .intro {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      text-align: center;
+    }
+
+    h2 {
+      color: var(--marron);
+      margin-top: 2rem;
+      text-align: center;
+    }
+
+    .acordeon {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    details {
+      background: #fff3c4;
+      border: 1px solid var(--amarillo);
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      padding: 1rem;
+      cursor: pointer;
+    }
+
+    details summary {
+      font-weight: bold;
+      color: var(--marron);
+      outline: none;
+    }
+
+    details p {
+      margin-top: 0.5rem;
+    }
+
+    footer {
+      background: var(--amarillo);
+      text-align: center;
+      padding: 1rem;
+      color: var(--marron);
+      font-size: 0.9rem;
+    }
+
+    img.interno {
+      max-width: 100%;
+      border-radius: 6px;
+      margin-top: 0.5rem;
+    }
+    .consejo-eco {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: linear-gradient(135deg, #f6c90e 0%, #ffe873 100%);
+  color: #4a3b0a;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  text-align: center;
+  animation: resaltar 3s ease-in-out infinite alternate;
+}
+
+.consejo-eco h2 {
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.consejo-eco p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Animación para un ligero brillo */
+@keyframes resaltar {
+  0% {
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transform: scale(1);
+  }
+  100% {
+    box-shadow: 0 12px 28px rgba(0,0,0,0.3);
+    transform: scale(1.03);
+  }
+
+  
+}
+.equipo {
+  max-width: 400px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: linear-gradient(135deg, #fff8dc, #f9e79f);
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.equipo h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #4a3b0a;
+  text-transform: uppercase;
+}
+
+.foto-equipo {
+  max-width: 50%;
+  border-radius: 20px;
+  border: 6px solid #f6c90e;  /* marco amarillo */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  transition: transform 0.4s ease;
+}
+
+.foto-equipo:hover {
+  transform: scale(1.05) rotate(-1deg); /* efecto al pasar el mouse */
+}
+
+.equipo p {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  color: #5a4a10;
+}
+.lugares-galeria {
+  max-width: 900px;
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.lugares-galeria h2 {
+  color: var(--marron);
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.galeria-lugares {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.galeria-lugares a {
+  text-decoration: none;
+  color: var(--marron);
+  font-weight: bold;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.galeria-lugares a:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.galeria-lugares img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 3px solid var(--amarillo);
+  margin-bottom: 0.5rem;
+}
+
+.galeria-lugares p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Producción de la Miel</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+    </nav>
+  </header>
+
+  <!-- Sección de imagen principal -->
+  <section id="inicio" class="hero">
+    <!-- Aquí se mostrará tu imagen grande de portada -->
+  </section>
+
+  <!-- Introducción -->
+  <section class="intro">
+    <p>
+      <!-- Escribe aquí una breve introducción sobre lo que se hablará más adelante -->
+      La producción de miel es un proceso natural y fascinante que involucra el trabajo
+      de las abejas y la dedicación de los apicultores. Aquí conocerás cada paso.
+    </p>
+  </section>
+
+  <h2>Preguntas y Respuestas</h2>
+  <section class="acordeon">
+    <details>
+      <summary>¿Cómo es su producción?</summary>
+      <p>
+        Aquí explica detalladamente el proceso de producción de la miel.
+      </p>
+      <!-- Inserta una foto dentro si quieres -->
+      <!-- <img src="foto-produccion.jpg" alt="Producción de la miel" class="interno"> -->
+       <section class="acordeon">
+  <a class="pregunta" href="produccion.html">¿Cómo es su producción?</a>
+  <!-- agrega otros enlaces para otras páginas -->
+</section>
+
+    </details>
+
+    <details>
+  <summary>¿Qué herramientas se necesitan?</summary>
+
+  <p>
+   Podrás conocer el equipo básico para la producción de miel.
+  </p>
+
+  <!-- Enlace pequeño que lleva a la página interna -->
+  <p>
+    <a href="herrmientas.html" class="link-interno"> ¿tipo de herramientas?</a>
+  </p>
+</details>
+
+
+    <details>
+      <summary>Beneficios de la miel</summary>
+      <p>
+        Habla de los beneficios nutricionales y medicinales.
+      </p>
+      <!-- <img src="foto-beneficios.jpg" alt="Beneficios de la miel" class="interno"> -->
+       <p>
+        <a href="beneficio de la miel.html" class="link-interno"> beneficos de la miel</a>
+       </p>
+    </details>
+    <details>
+      <summary>Impotancia de la apicultura</summary>
+      <p>
+        conoceras mas de la importancia de la apicultra
+      </p>
+      <!-- <img src="foto-beneficios.jpg" alt="Beneficios de la miel" class="interno"> -->
+       <p>
+        <a href="importancia de la apicultura.html" class="link-interno"> beneficos de la miel</a>
+       </p>
+    </details>
+    
+  </section>
+  <section class="consejo-eco">
+  <h2>consejo del dia</h2>
+  <p>
+    Planta flores nativas cerca de tu casa o en tu jardín.
+    Ayudarás a las abejas y a otros polinizadores a encontrar
+    alimento durante todo el año.
+  </p>
+</section>
+<section class="equipo">
+  <h2>Equipo de Trabajo</h2>
+  <img src="equipo.jpg" alt="Nuestro equipo de trabajo" class="foto-equipo">
+  <p>
+    Somos un grupo apasionado por la apicultura y el cuidado del medio ambiente.
+  </p>
+</section>
+<!-- Lugares que visité -->
+<section class="lugares-galeria">
+  <h2>Lugares que visitamos</h2>
+  <div class="galeria-lugares">
+    <a href="https://maps.app.goo.gl/bAdvqY5jX8BZ33qt7" target="_blank">
+      <img src="cajotas 2.jpg" alt="apicola gil">
+      <p>apicola gil</p>
+    </a>
+    <a href="https://maps.app.goo.gl/ngAUWhboXB2cDRY26" target="_blank">
+      <img src="cajotas.jpg" alt="Apicultor">
+      <p>Apicultor</p>
+    </a>
+  </div>
+</section>
+
+
+
+  <footer>
+    &copy; 2025 rocio magana. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
